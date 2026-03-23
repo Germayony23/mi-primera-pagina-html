@@ -1,0 +1,23 @@
+header {
+    text-align: center;
+    background-color: aqua;
+    color: rgb(8, 8, 8);
+    padding: 10px;
+    border-radius: 10px; 
+    width: 50%;
+}
+
+body{
+    background-color: bisque;
+}
+h1{
+    color: brown;
+}
+
+nav {
+    text-align: center;
+}
+
+img{
+    background-image: 10px;
+    }
